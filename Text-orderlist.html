@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" value="" id="Names" placeholder="Enter Data"/>
+    <button value="Add" onclick="dataAcess()">Add</button>
+    <ol id="myList">
+
+    </ol>
+
+    <script>
+        function dataAcess()
+        {
+            var data=document.getElementById("Names").value;
+            var li=document.createElement("li");
+            li.textContent=data;
+            document.getElementById("myList").append(li);
+            document.getElementById("Names").value="";
+           // alert(data);
+        }
+    </script>
+    
+</body>
+</html>
